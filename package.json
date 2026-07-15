@@ -1,0 +1,15 @@
+{
+  "name": "toms-tiki-drinks-designmd-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Follow-along demo for the DESIGN.md video: validate, fix a WCAG contrast issue, diff, and export.",
+  "scripts": {
+    "lint": "design.md lint DESIGN.md",
+    "lint:before": "design.md lint DESIGN.before.md",
+    "diff": "design.md diff DESIGN.before.md DESIGN.md",
+    "export": "design.md export --format css-tailwind DESIGN.md"
+  },
+  "devDependencies": {
+    "@google/design.md": "0.3.0"
+  }
+}
